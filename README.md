@@ -44,6 +44,7 @@ daily leetcode soln
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AyushYadav82/leetcode-dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AyushYadav82/leetcode-dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0496-next-greater-element-i](https://github.com/AyushYadav82/leetcode-dsa/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/AyushYadav82/leetcode-dsa/tree/master/0503-next-greater-element-ii) |
 | [0506-relative-ranks](https://github.com/AyushYadav82/leetcode-dsa/tree/master/0506-relative-ranks) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AyushYadav82/leetcode-dsa/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/AyushYadav82/leetcode-dsa/tree/master/0643-maximum-average-subarray-i) |
@@ -558,6 +559,7 @@ daily leetcode soln
 | [0150-evaluate-reverse-polish-notation](https://github.com/AyushYadav82/leetcode-dsa/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/AyushYadav82/leetcode-dsa/tree/master/0155-min-stack) |
 | [0496-next-greater-element-i](https://github.com/AyushYadav82/leetcode-dsa/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/AyushYadav82/leetcode-dsa/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/AyushYadav82/leetcode-dsa/tree/master/0678-valid-parenthesis-string) |
 | [0682-baseball-game](https://github.com/AyushYadav82/leetcode-dsa/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/AyushYadav82/leetcode-dsa/tree/master/0739-daily-temperatures) |
@@ -592,6 +594,7 @@ daily leetcode soln
 | ------- |
 | [0042-trapping-rain-water](https://github.com/AyushYadav82/leetcode-dsa/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/AyushYadav82/leetcode-dsa/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/AyushYadav82/leetcode-dsa/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/AyushYadav82/leetcode-dsa/tree/master/0739-daily-temperatures) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/AyushYadav82/leetcode-dsa/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2104-sum-of-subarray-ranges](https://github.com/AyushYadav82/leetcode-dsa/tree/master/2104-sum-of-subarray-ranges) |
