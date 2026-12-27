@@ -331,6 +331,7 @@ daily leetcode soln
 | [3870-count-commas-in-range](https://github.com/AyushYadav82/leetcode-dsa/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/AyushYadav82/leetcode-dsa/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/AyushYadav82/leetcode-dsa/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/AyushYadav82/leetcode-dsa/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -397,6 +398,7 @@ daily leetcode soln
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/AyushYadav82/leetcode-dsa/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AyushYadav82/leetcode-dsa/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3794-reverse-string-prefix](https://github.com/AyushYadav82/leetcode-dsa/tree/master/3794-reverse-string-prefix) |
+| [3894-traffic-signal-color](https://github.com/AyushYadav82/leetcode-dsa/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -522,6 +524,7 @@ daily leetcode soln
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/AyushYadav82/leetcode-dsa/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/AyushYadav82/leetcode-dsa/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/AyushYadav82/leetcode-dsa/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/AyushYadav82/leetcode-dsa/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
