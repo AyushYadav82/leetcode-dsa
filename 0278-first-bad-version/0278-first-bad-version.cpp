@@ -11,7 +11,7 @@ public:
             if(isBadVersion(mid)){
                 ans=mid;
                 right=mid-1;
-            }else {
+            }else{
                 left=mid+1;
             }
         }
