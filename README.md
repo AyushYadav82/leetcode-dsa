@@ -257,6 +257,7 @@ daily leetcode soln
 | [1331-rank-transform-of-an-array](https://github.com/AyushYadav82/leetcode-dsa/tree/master/1331-rank-transform-of-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/AyushYadav82/leetcode-dsa/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1748-sum-of-unique-elements](https://github.com/AyushYadav82/leetcode-dsa/tree/master/1748-sum-of-unique-elements) |
+| [1796-second-largest-digit-in-a-string](https://github.com/AyushYadav82/leetcode-dsa/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AyushYadav82/leetcode-dsa/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/AyushYadav82/leetcode-dsa/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/AyushYadav82/leetcode-dsa/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -390,6 +391,7 @@ daily leetcode soln
 | [1021-remove-outermost-parentheses](https://github.com/AyushYadav82/leetcode-dsa/tree/master/1021-remove-outermost-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/AyushYadav82/leetcode-dsa/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/AyushYadav82/leetcode-dsa/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [1796-second-largest-digit-in-a-string](https://github.com/AyushYadav82/leetcode-dsa/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/AyushYadav82/leetcode-dsa/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/AyushYadav82/leetcode-dsa/tree/master/1927-sum-game) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AyushYadav82/leetcode-dsa/tree/master/2053-kth-distinct-string-in-an-array) |
